@@ -40,7 +40,7 @@ out/
 .env.development.local
 .env.test.local
 .env.production.local
-*.env
+# Note: .env.example files ARE tracked (templates)
 
 # IDE
 .vscode/
@@ -71,6 +71,7 @@ logs/
 
 # Supabase local
 .supabase/
+supabase/.temp/
 
 # MCP local config
 .learning-mode/
